@@ -11,4 +11,5 @@
 		<li IfModActive="det.stonebornfaction">1.6/FactionLoader/WithExpansion</li>
 		<li IfModNotActive="det.stonebornfaction">1.6/FactionLoader/NoExpansion</li>
 	</v1.6>
-</loadFolders>
+`n`n  <v1.7>`n    <li>Common</li>`n    <li>1.7</li>`n  </v1.7>`n</loadFolders>
+
